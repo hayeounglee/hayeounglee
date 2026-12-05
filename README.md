@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Hayoung Lee 🦛</h1>
+<h1 align="center">Hi 👋, I'm Hayeong Lee 🦛</h1>
 <h3 align="center">Cloud Infrastructure Engineer | Linux · Kubernetes · AWS</h3>
 
 <br/>
